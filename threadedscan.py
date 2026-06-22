@@ -64,5 +64,5 @@ def main():
 
 
 if __name__ == "__main__":
-	target = input("Enter target: ")
+	target = input("Enter target IP or Hostname: ")
 	main()

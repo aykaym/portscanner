@@ -7,6 +7,7 @@ import subprocess
 
 #subprocess.call('clear', shell=True)
 print_lock = threading.Lock()
+
 def header(start, target):
     tgtIP = gethostbyname(target)
     tgtName = gethostbyaddr(tgtIP)
@@ -63,5 +64,5 @@ def main():
 
 
 if __name__ == "__main__":
-	target = input("Enter IP or host to scan: ")
+	target = input("Enter target: ")
 	main()
